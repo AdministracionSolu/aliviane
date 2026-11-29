@@ -224,3 +224,20 @@ Ventana de cupo: se libera el 28-nov desde ~13:09 CDMX.
 - [x] `/guias/dominio-y-hosting/` · fija (ya estaba en Google)
 
 Ventana de cupo: se libera el 29-nov desde ~12:52 CDMX (la mayoría desde ~12:59).
+
+## 2026-11-29 (cuenta ejemplosignsolu, `/u/4/`, ~14:10–14:19 CDMX) · 10 pedidas · entraron 10 · sin «Cuota superada»
+
+(ronda del día; orden SignSolú → Makatea → Comprafin → La Ola → Solú → Aliviane). Se tomaron fijas del sitemap nunca pedidas (guías y herramientas de servicio/WhatsApp/QR primero). Las 10 ya decían «La URL está en Google»: todas «fija (ya estaba en Google)». Comprobante: aviso verde en las 10 (por script). La ventana de ayer ya estaba libre: ninguna «Cuota superada».
+
+- [x] `/guias/que-es-un-sitio-web/` · fija (ya estaba en Google)
+- [x] `/guias/seo-local/` · fija (ya estaba en Google)
+- [x] `/guias/como-atraer-clientes/` · fija (ya estaba en Google)
+- [x] `/guias/bot-para-whatsapp/` · fija (ya estaba en Google)
+- [x] `/guias/mensajes-automaticos-whatsapp/` · fija (ya estaba en Google)
+- [x] `/herramientas/menu-qr/` · fija (ya estaba en Google)
+- [x] `/herramientas/menu-digital/` · fija (ya estaba en Google)
+- [x] `/herramientas/tarjeta-de-presentacion-digital/` · fija (ya estaba en Google)
+- [x] `/guias/cobrar-con-qr/` · fija (ya estaba en Google)
+- [x] `/guias/negocios-desde-casa/` · fija (ya estaba en Google)
+
+Ventana de cupo: se libera el 30-nov desde ~14:10 CDMX.
