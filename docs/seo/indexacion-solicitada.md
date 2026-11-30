@@ -241,3 +241,20 @@ Ventana de cupo: se libera el 29-nov desde ~12:52 CDMX (la mayoría desde ~12:59
 - [x] `/guias/negocios-desde-casa/` · fija (ya estaba en Google)
 
 Ventana de cupo: se libera el 30-nov desde ~14:10 CDMX.
+
+## 2026-11-30 (cuenta ejemplosignsolu, `/u/4/`, ~14:11–14:20 CDMX) · 10 pedidas · entraron 10 · sin «Cuota superada»
+
+(ronda del día; orden SignSolú → Makatea → Comprafin → La Ola → Solú → Aliviane). Fijas del sitemap nunca pedidas, en el orden de `ORDEN_PUBLICACION.md`. Las 10 ya decían «La URL está en Google». Nunca `/sitios/`.
+
+- [x] `/guias/traslado-de-dominio/` · fija (ya estaba en Google)
+- [x] `/guias/hosting-en-mexico/` · fija (ya estaba en Google)
+- [x] `/herramientas/leer-qr-wifi/` · fija (ya estaba en Google)
+- [x] `/comparar/precios-de-hostinger/` · fija (ya estaba en Google)
+- [x] `/herramientas/buscar-dominio/` · fija (ya estaba en Google)
+- [x] `/plantillas/ejemplos-de-landing-page/` · fija (ya estaba en Google)
+- [x] `/herramientas/volantes/` · fija (ya estaba en Google)
+- [x] `/herramientas/flyer-informativo/` · fija (ya estaba en Google)
+- [x] `/herramientas/favicon/` · fija (ya estaba en Google)
+- [x] `/guias/negocios-en-linea/` · fija (ya estaba en Google)
+
+Ventana de cupo: se libera el 1-dic desde ~14:11 CDMX.
