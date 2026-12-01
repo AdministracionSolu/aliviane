@@ -258,3 +258,20 @@ Ventana de cupo: se libera el 30-nov desde ~14:10 CDMX.
 - [x] `/guias/negocios-en-linea/` · fija (ya estaba en Google)
 
 Ventana de cupo: se libera el 1-dic desde ~14:11 CDMX.
+
+## 2026-12-01 (cuenta ejemplosignsolu, `/u/4/`, ~14:31–14:41 CDMX) · 10 pedidas · entraron 10 · sin «Cuota superada»
+
+(ronda del día). Las 10 de la cola salieron «La URL está en Google» al inspeccionar. Se pidieron igual como relleno de fijas para que Google las vuelva a leer.
+
+- [x] `/herramientas/qr-wifi/` · fija (ya estaba en Google)
+- [x] `/herramientas/menu-de-restaurante/` · fija (ya estaba en Google)
+- [x] `/comparar/precios-de-wix/` · fija (ya estaba en Google)
+- [x] `/guias/analisis-foda/` · fija (ya estaba en Google)
+- [x] `/guias/modelo-canvas/` · fija (ya estaba en Google)
+- [x] `/guias/mision-y-vision/` · fija (ya estaba en Google)
+- [x] `/herramientas/flyer/` · fija (ya estaba en Google)
+- [x] `/guias/negocios-rentables/` · fija (ya estaba en Google)
+- [x] `/herramientas/link-de-whatsapp/` · fija (ya estaba en Google)
+- [x] `/herramientas/qr-de-instagram/` · fija (ya estaba en Google)
+
+Ventana de cupo: se libera el 2-dic desde ~14:31 CDMX.
