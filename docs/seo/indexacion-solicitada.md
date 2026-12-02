@@ -275,3 +275,19 @@ Ventana de cupo: se libera el 1-dic desde ~14:11 CDMX.
 - [x] `/herramientas/qr-de-instagram/` · fija (ya estaba en Google)
 
 Ventana de cupo: se libera el 2-dic desde ~14:31 CDMX.
+
+## 2026-12-02 (cuenta ejemplosignsolu, `/u/4/`, ~15:19–15:09 CDMX) · 11 intentos · entraron 6 · «Cuota superada» en el 11º
+
+Se inspeccionaron 8 del sitemap que nunca se habían pedido (`/guias/anuncio-publicitario/`, `/guias/codigo-de-barras-en-excel/`, `/guias/franquicias-baratas/`, `/guias/marketing-b2b/`, `/herramientas/aviso-de-privacidad/`, `/herramientas/cartel-publicitario/`, `/herramientas/firma-de-correo/`, `/herramientas/horario-de-atencion/`) y las 8 ya estaban en Google. Se llenó con las de más `volumen_mexico` que no se pedían desde hace 14 días o más.
+
+Google contestó 4 veces con el aviso rojo «Se ha producido un problema al enviar la solicitud de indexación»: 2 en `/herramientas/tarjetas-de-presentacion/`, 1 en `/guias/marketing-digital/` (entró al segundo intento) y 1 en `/herramientas/nota-de-remision/`. El 11º intento (`/guias/isotipo-imagotipo-logotipo/`) dio «Cuota superada». **Medido: los avisos rojos sí gastan cupo en esta cuenta (6 entradas + 4 rojos + 1 = 11).**
+
+- [x] `/guias/acortar-link/` · fija (ya estaba en Google)
+- [x] `/guias/google-mi-negocio/` · fija (ya estaba en Google)
+- [x] `/herramientas/generador-de-codigo-de-barras/` · fija (ya estaba en Google)
+- [x] `/herramientas/paleta-de-colores/` · fija (ya estaba en Google)
+- [x] `/guias/marketing-digital/` · fija (ya estaba en Google)
+- [x] `/herramientas/slogan/` · fija (ya estaba en Google)
+- [ ] `/herramientas/tarjetas-de-presentacion/`, `/herramientas/nota-de-remision/`, `/guias/isotipo-imagotipo-logotipo/` · no entraron: primeras para mañana
+
+Ventana de cupo: se libera el 3-dic desde ~15:09 CDMX.
