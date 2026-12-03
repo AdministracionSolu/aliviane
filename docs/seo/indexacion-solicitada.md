@@ -291,3 +291,20 @@ Google contestó 4 veces con el aviso rojo «Se ha producido un problema al envi
 - [ ] `/herramientas/tarjetas-de-presentacion/`, `/herramientas/nota-de-remision/`, `/guias/isotipo-imagotipo-logotipo/` · no entraron: primeras para mañana
 
 Ventana de cupo: se libera el 3-dic desde ~15:09 CDMX.
+
+## 2026-12-03 (cuenta ejemplosignsolu, `/u/4/`, ~16:30–16:18 CDMX) · 10 pedidas · entraron 10 · sin «Cuota superada» ni avisos rojos
+
+Las 3 que ayer no entraron (`/herramientas/tarjetas-de-presentacion/`, `/herramientas/nota-de-remision/`, `/guias/isotipo-imagotipo-logotipo/`) ya estaban en Google: no se pidieron. Todo lo inspeccionado ya está en Google; se llenó con fijas del sitemap que nunca se habían pedido.
+
+- [x] `/guias/marketing-de-contenidos/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/marketing-en-redes-sociales/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/mensajes-programados-whatsapp/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/negocio-de-comida/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/plan-de-ventas/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/valores-de-una-empresa/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/flyer-de-futbol/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/flyer-de-rifa/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/flyer-para-fiesta/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/letras-para-logo/` · fija nunca pedida (ya estaba en Google)
+
+Ventana de cupo: se libera el 4-dic desde ~16:18 CDMX.
