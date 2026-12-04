@@ -308,3 +308,21 @@ Las 3 que ayer no entraron (`/herramientas/tarjetas-de-presentacion/`, `/herrami
 - [x] `/herramientas/letras-para-logo/` · fija nunca pedida (ya estaba en Google)
 
 Ventana de cupo: se libera el 4-dic desde ~16:18 CDMX.
+
+## 2026-12-04 (cuenta ejemplosignsolu, `/u/4/`, ~16:31–16:42 CDMX) · 11 intentos · entraron 10 · 1 rojo · sin «Cuota superada»
+
+Las 16 fijas de la cola se inspeccionaron antes y todas ya estaban en Google; se piden como relleno (fijas nunca pedidas, por volumen).
+
+- [x] `/herramientas/recibo-de-pago/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/seo/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/banner/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/que-es-una-landing-page/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/crear-logo-gratis/` · fija nunca pedida (ya estaba en Google)
+- [ ] `/herramientas/crear-logo-con-ia/` · rojo «Se ha producido un problema al enviar la solicitud»; relleno, no se reintentó
+- [x] `/plantillas/formato-de-cotizacion/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/nombres-para-empresas/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/plan-de-negocios/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/xml-de-factura/` · fija nunca pedida (ya estaba en Google)
+- [x] `/plantillas/orden-de-compra/` · fija nunca pedida (ya estaba en Google)
+
+Ventana de cupo: se libera el 5-dic desde ~16:42 CDMX.
