@@ -326,3 +326,18 @@ Las 16 fijas de la cola se inspeccionaron antes y todas ya estaban en Google; se
 - [x] `/plantillas/orden-de-compra/` · fija nunca pedida (ya estaba en Google)
 
 Ventana de cupo: se libera el 5-dic desde ~16:42 CDMX.
+
+## 2026-12-05 (cuenta ejemplosignsolu, `/u/4/`, ~16:44–16:56 CDMX) · 10 pedidas · entraron 10 · sin «Cuota superada»
+
+Como ayer, todas las fijas inspeccionadas ya estaban en Google; se piden como relleno (fijas nunca pedidas, en el orden del sitemap). Sin rojos.
+
+- [x] `/herramientas/letrero-se-vende/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/logo-minimalista/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/logo-para-restaurante/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/orden-de-servicio/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/politica-de-devoluciones/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/nombres-para-restaurantes/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/logo-para-marca-de-ropa/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/nombres-para-salon-de-belleza/` · fija nunca pedida (ya estaba en Google)
+- [x] `/paginas-web/tienda-de-ropa/` · fija nunca pedida (ya estaba en Google)
+- [x] `/plantillas/plantillas-para-instagram/` · fija nunca pedida (ya estaba en Google)
