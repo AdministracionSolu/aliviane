@@ -341,3 +341,19 @@ Como ayer, todas las fijas inspeccionadas ya estaban en Google; se piden como re
 - [x] `/herramientas/nombres-para-salon-de-belleza/` · fija nunca pedida (ya estaba en Google)
 - [x] `/paginas-web/tienda-de-ropa/` · fija nunca pedida (ya estaba en Google)
 - [x] `/plantillas/plantillas-para-instagram/` · fija nunca pedida (ya estaba en Google)
+
+## 2026-12-06 (cuenta ejemplosignsolu, `/u/4/`, ~20:05–20:10 CDMX) · 11 intentos · entraron 8 · 3 rojos · se paró en el tope de 11
+
+No hay páginas nuevas. Las fijas que nunca se habían pedido ya estaban en Google; se pidieron como relleno. Hubo 3 rojos («Se ha producido un problema al enviar la solicitud»), que no se reintentaron por ser relleno.
+
+- [x] `/herramientas/logo-para-camisetas/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/logo-para-carniceria/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/nombres-para-polleria/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/paleta-de-colores-beige/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/paleta-de-colores-gris/` · fija nunca pedida (ya estaba en Google)
+- [x] `/herramientas/tarjetas-de-presentacion-para-abogados/` · fija nunca pedida (ya estaba en Google)
+- [x] `/paginas-web/promociones-de-hamburguesas/` · fija nunca pedida (ya estaba en Google)
+- [x] `/plantillas/plantillas-html/` · fija nunca pedida (ya estaba en Google)
+- [ ] `/herramientas/logo-para-empresa-de-transporte/` · rojo
+- [ ] `/herramientas/nombres-para-tiendas-de-ropa/` · rojo
+- [ ] `/herramientas/paleta-de-colores-naranja/` · rojo
