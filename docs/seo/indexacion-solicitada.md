@@ -357,3 +357,19 @@ No hay páginas nuevas. Las fijas que nunca se habían pedido ya estaban en Goog
 - [ ] `/herramientas/logo-para-empresa-de-transporte/` · rojo
 - [ ] `/herramientas/nombres-para-tiendas-de-ropa/` · rojo
 - [ ] `/herramientas/paleta-de-colores-naranja/` · rojo
+
+## 2026-12-07 (cuenta ejemplosignsolu, `/u/4/`, ~20:44–20:54 CDMX) · 11 intentos · entraron 9 · 2 rojos · se paró en el tope de 11
+
+No hay páginas nuevas en el sitemap. Se inspeccionaron 4 fijas que nunca se habían pedido (`/guias/tienda-en-linea/`, `/guias/como-vender-por-internet/`, `/herramientas/terminos-y-condiciones/`, `/herramientas/tarjeta-de-lealtad/`): las 4 ya estaban en Google. Se pidieron como relleno las fijas de más `volumen_mexico` que no se pedían desde hace más de 14 días. Hubo 2 rojos («Se ha producido un problema al enviar la solicitud»), que no se reintentaron por ser relleno.
+
+- [x] `/herramientas/tarjetas-de-presentacion/` · fija, última vez 17-nov (ya estaba en Google)
+- [x] `/herramientas/nota-de-remision/` · fija, última vez 18-nov (ya estaba en Google)
+- [x] `/guias/isotipo-imagotipo-logotipo/` · fija, última vez 18-nov (ya estaba en Google)
+- [x] `/herramientas/menu-de-cafeteria/` · fija, última vez 14-nov (ya estaba en Google)
+- [x] `/guias/seo-y-sem/` · fija, última vez 20-nov (ya estaba en Google)
+- [x] `/herramientas/paleta-de-colores-cafe/` · fija, última vez 16-nov (ya estaba en Google)
+- [x] `/herramientas/letrero-abierto-cerrado/` · fija, última vez 16-nov (ya estaba en Google)
+- [x] `/herramientas/combinaciones-de-colores/` · fija, última vez 16-nov (ya estaba en Google)
+- [x] `/herramientas/aviso-de-privacidad/` · fija, última vez 16-nov (ya estaba en Google)
+- [ ] `/guias/tienda-en-linea/` · fija nunca pedida (ya estaba en Google) · rojo
+- [ ] `/guias/como-vender-por-internet/` · fija nunca pedida (ya estaba en Google) · rojo
