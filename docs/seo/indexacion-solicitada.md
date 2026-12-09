@@ -373,3 +373,19 @@ No hay páginas nuevas en el sitemap. Se inspeccionaron 4 fijas que nunca se hab
 - [x] `/herramientas/aviso-de-privacidad/` · fija, última vez 16-nov (ya estaba en Google)
 - [ ] `/guias/tienda-en-linea/` · fija nunca pedida (ya estaba en Google) · rojo
 - [ ] `/guias/como-vender-por-internet/` · fija nunca pedida (ya estaba en Google) · rojo
+
+## 2026-12-08 (cuenta ejemplosignsolu, `/u/4/`, ~23:46–23:59 CDMX) · 11 intentos · entraron 10 · 1 rojo · se paró en el tope de 11
+
+No hay páginas nuevas en el sitemap. Los 3 índices que nunca se habían pedido (`/herramientas/`, `/guias/`, `/plantillas/`) ya estaban en Google. Se pidieron como relleno las fijas de más `volumen_mexico` que no se pedían desde hace más de 14 días. `/herramientas/folleto/` resultó NO estar en Google. `/herramientas/nota-de-venta/` dio rojo y no se reintentó por ser relleno.
+
+- [x] `/guias/comprar-dominio/` · fija, última vez 16-nov (ya estaba en Google)
+- [x] `/guias/ideas-de-negocio/` · fija, última vez 16-nov (ya estaba en Google)
+- [x] `/guias/imprimir-tarjetas-de-presentacion/` · fija, última vez 16-nov (ya estaba en Google)
+- [x] `/guias/sitios-de-google/` · fija, última vez 16-nov (ya estaba en Google)
+- [x] `/guias/formato-de-factura/` · fija, última vez 16-nov (ya estaba en Google)
+- [x] `/guias/agencia-de-marketing-digital/` · fija, última vez 16-nov (ya estaba en Google)
+- [x] `/herramientas/folleto/` · fija, última vez 16-nov, NO estaba en Google
+- [x] `/herramientas/paleta-de-colores-azul/` · fija, última vez 16-nov (ya estaba en Google)
+- [x] `/herramientas/letreros-para-negocios/` · fija, última vez 17-nov (ya estaba en Google)
+- [ ] `/herramientas/nota-de-venta/` · fija, última vez 17-nov (ya estaba en Google) · rojo
+- [x] `/guias/palabras-clave/` · fija, última vez 17-nov (ya estaba en Google)
