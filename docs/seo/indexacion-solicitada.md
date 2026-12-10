@@ -389,3 +389,19 @@ No hay páginas nuevas en el sitemap. Los 3 índices que nunca se habían pedido
 - [x] `/herramientas/letreros-para-negocios/` · fija, última vez 17-nov (ya estaba en Google)
 - [ ] `/herramientas/nota-de-venta/` · fija, última vez 17-nov (ya estaba en Google) · rojo
 - [x] `/guias/palabras-clave/` · fija, última vez 17-nov (ya estaba en Google)
+
+## 2026-12-09 (cuenta ejemplosignsolu, `/u/4/`, ~00:42–00:56 CDMX del 10-dic) · 11 intentos · entraron 9 · 2 rojos · se paró en el tope de 11
+
+No hay páginas nuevas en el sitemap y la portada ya está en Google. La cuenta de servicio no tiene acceso a esta propiedad en la API, así que se inspeccionó en el panel: las 7 revisadas ya estaban en Google. Relleno con las fijas que llevaban más tiempo sin pedirse (17 y 18-nov), de más a menos `volumen_mexico`. Los rojos no se reintentaron.
+
+- [x] `/herramientas/iconos-para-historias-destacadas/` · fija, última vez 17-nov (ya estaba en Google)
+- [ ] `/herramientas/lona-publicitaria/` · fija, última vez 17-nov (ya estaba en Google) · rojo
+- [x] `/herramientas/recibo-de-renta/` · fija, última vez 17-nov (ya estaba en Google)
+- [x] `/guias/boletin-informativo/` · fija, última vez 18-nov (ya estaba en Google)
+- [x] `/guias/link-de-pago/` · fija, última vez 18-nov (ya estaba en Google)
+- [x] `/guias/link-en-bio/` · fija, última vez 18-nov (ya estaba en Google)
+- [ ] `/guias/mensaje-de-recordatorio-para-clientes/` · fija, última vez 18-nov (ya estaba en Google) · rojo
+- [x] `/herramientas/cupon-de-descuento/` · fija, última vez 18-nov (ya estaba en Google)
+- [x] `/herramientas/lista-de-precios/` · fija, última vez 18-nov (ya estaba en Google)
+- [x] `/herramientas/logo-para-unas/` · fija, última vez 23-nov (ya estaba en Google)
+- [x] `/guias/campana-publicitaria/` · fija, última vez 24-nov (ya estaba en Google)
