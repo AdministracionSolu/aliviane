@@ -405,3 +405,18 @@ No hay páginas nuevas en el sitemap y la portada ya está en Google. La cuenta 
 - [x] `/herramientas/lista-de-precios/` · fija, última vez 18-nov (ya estaba en Google)
 - [x] `/herramientas/logo-para-unas/` · fija, última vez 23-nov (ya estaba en Google)
 - [x] `/guias/campana-publicitaria/` · fija, última vez 24-nov (ya estaba en Google)
+
+## 2026-12-11 (cuenta ejemplosignsolu, `/u/4/`, ~10:58–11:12 CDMX) · 10 intentos · entraron 10 · 0 rojo(s) · sin «Cuota superada»
+
+Sin API para esta propiedad: se tomaron las fijas del sitemap que nunca se habían pedido; inspección en el panel (todas ya estaban en Google).
+
+- [x] `/guias/agencia-seo/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/anuncio-publicitario/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/codigo-de-barras-en-excel/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/como-emprender-un-negocio/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/como-registrar-una-marca/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/como-vender-por-internet/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/frases-de-emprendedores/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/franquicias-baratas/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/frases-para-vender/` · fija nunca pedida (ya estaba en Google)
+- [x] `/guias/marketing-b2b/` · fija nunca pedida (ya estaba en Google)
