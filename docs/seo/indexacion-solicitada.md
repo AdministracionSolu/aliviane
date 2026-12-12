@@ -420,3 +420,18 @@ Sin API para esta propiedad: se tomaron las fijas del sitemap que nunca se habí
 - [x] `/guias/franquicias-baratas/` · fija nunca pedida (ya estaba en Google)
 - [x] `/guias/frases-para-vender/` · fija nunca pedida (ya estaba en Google)
 - [x] `/guias/marketing-b2b/` · fija nunca pedida (ya estaba en Google)
+
+## 2026-12-12 (cuenta ejemplosignsolu, `/u/4/`, ~11:02–11:08 CDMX) · 10 intentos · entraron 10 · 0 rojo(s) · sin «Cuota superada»
+
+Todo el sitemap ya se pidió alguna vez: se inspeccionaron 32 de las pedidas hace más de 3 días y van primero las 7 que siguen fuera de Google; el resto, las de más tiempo sin pedir.
+
+- [x] `/guias/que-es-un-dominio/` · no estaba en Google (ya pedida antes)
+- [x] `/guias/como-crear-una-pagina-web/` · no estaba en Google (ya pedida antes)
+- [x] `/guias/pagina-de-facebook-para-negocio/` · no estaba en Google (ya pedida antes)
+- [x] `/herramientas/qr-de-facebook/` · no estaba en Google (ya pedida antes)
+- [x] `/herramientas/folleto/` · no estaba en Google (ya pedida antes)
+- [x] `/herramientas/catalogo-digital/` · no estaba en Google (ya pedida antes)
+- [x] `/herramientas/logo-para-equipo-de-futbol/` · no estaba en Google (ya pedida antes)
+- [x] `/guias/publicidad-para-negocios/` · relleno, 18 días sin pedir (ya estaba en Google)
+- [x] `/guias/slug-seo/` · relleno, 18 días sin pedir (ya estaba en Google)
+- [x] `/guias/terminal-para-cobrar-con-tarjeta/` · relleno, 18 días sin pedir (ya estaba en Google)
