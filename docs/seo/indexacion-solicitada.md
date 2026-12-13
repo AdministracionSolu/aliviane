@@ -435,3 +435,18 @@ Todo el sitemap ya se pidió alguna vez: se inspeccionaron 32 de las pedidas hac
 - [x] `/guias/publicidad-para-negocios/` · relleno, 18 días sin pedir (ya estaba en Google)
 - [x] `/guias/slug-seo/` · relleno, 18 días sin pedir (ya estaba en Google)
 - [x] `/guias/terminal-para-cobrar-con-tarjeta/` · relleno, 18 días sin pedir (ya estaba en Google)
+
+## 2026-12-13 (cuenta ejemplosignsolu, `/u/5/`, ~15:54–16:01 CDMX) · 10 intentos · entraron 10 · 0 rojo(s) · sin «Cuota superada»
+
+Se inspeccionaron 52 en el panel: sólo 2 fuera de Google. El resto, páginas de servicio y las de más tiempo sin pedir.
+
+- [x] `/herramientas/firma-de-gmail/` · no estaba en Google (ya pedida antes)
+- [x] `/herramientas/logo-animado/` · no estaba en Google (ya pedida antes)
+- [x] `/pagina-web-para-negocio/` · relleno (ya estaba en Google)
+- [x] `/landing-page/` · relleno (ya estaba en Google)
+- [x] `/diseno-de-paginas-web/` · relleno (ya estaba en Google)
+- [x] `/guias/correo-corporativo/` · relleno (ya estaba en Google)
+- [x] `/guias/whatsapp-business-para-empresas/` · relleno (ya estaba en Google)
+- [x] `/herramientas/lector-qr/` · relleno (ya estaba en Google)
+- [x] `/herramientas/generador-de-qr/` · relleno (ya estaba en Google)
+- [x] `/herramientas/nombres-para-barberia/` · relleno (ya estaba en Google)
