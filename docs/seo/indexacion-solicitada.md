@@ -450,3 +450,18 @@ Se inspeccionaron 52 en el panel: sólo 2 fuera de Google. El resto, páginas de
 - [x] `/herramientas/lector-qr/` · relleno (ya estaba en Google)
 - [x] `/herramientas/generador-de-qr/` · relleno (ya estaba en Google)
 - [x] `/herramientas/nombres-para-barberia/` · relleno (ya estaba en Google)
+
+## 2026-12-14 (cuenta ejemplosignsolu, `/u/5/`, ~16:01–16:06 CDMX) · 10 intentos · entraron 10 · 0 rojo(s) · sin «Cuota superada»
+
+Se inspeccionaron 27 en el panel: todas en Google. Van guías y herramientas con más tiempo sin pedirse o con rojo la última vez.
+
+- [x] `/guias/publicidad-en-facebook/` · relleno (ya estaba en Google)
+- [x] `/guias/publicidad-en-google/` · relleno (ya estaba en Google)
+- [x] `/guias/publicidad-en-instagram/` · relleno (ya estaba en Google)
+- [x] `/guias/resenas-de-google/` · relleno (ya estaba en Google)
+- [x] `/guias/tienda-en-linea/` · relleno (ya estaba en Google)
+- [x] `/guias/mensaje-de-recordatorio-para-clientes/` · relleno (ya estaba en Google)
+- [x] `/herramientas/nota-de-venta/` · relleno (ya estaba en Google)
+- [x] `/herramientas/firma-de-correo/` · relleno (ya estaba en Google)
+- [x] `/herramientas/crear-logo-con-ia/` · relleno (ya estaba en Google)
+- [x] `/herramientas/tarjeta-de-lealtad/` · relleno (ya estaba en Google)
