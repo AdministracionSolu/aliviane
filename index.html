@@ -49,6 +49,12 @@
   .portada .intro p { margin: 0; max-width: 36ch; font-size: 19px; color: var(--suave); }
   .portada .intro p:first-child { color: var(--texto); }
 
+  .cifras { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 96px; }
+  .cifra { background: var(--fondo-2); border-radius: 22px; padding: 36px 32px 32px; }
+  .cifra b { display: block; font-weight: 500; font-size: clamp(48px, 5.6vw, 84px); line-height: 1; letter-spacing: -0.05em; margin-bottom: 18px; font-variant-numeric: tabular-nums; }
+  .cifra span { color: var(--suave); font-size: 15px; line-height: 1.5; display: block; max-width: 22ch; }
+  .dato { display: inline-block; margin: 0 0 24px; padding: 8px 16px; border-radius: 999px; background: var(--fondo-2); color: var(--texto); font-size: 14px; }
+  @media (max-width: 980px) { .cifras { grid-template-columns: repeat(2, 1fr); gap: 14px; } .cifra { padding: 28px 24px; } }
   section { padding: 140px 0; }
   .titulo { max-width: 760px; margin-bottom: 96px; }
   .titulo small { display: block; font-size: 15px; color: var(--gris); margin-bottom: 18px; }
@@ -120,6 +126,12 @@
       <p>Aliviane es un grupo de empresas operativas que comparten capital, talento y una misma forma de trabajar.</p>
       <p>No somos un fondo ni una agencia. Somos operadores que construyen con paciencia y responden por cada empresa del grupo.</p>
     </div>
+    <div class="cifras aparece">
+      <div class="cifra"><b data-n="27">27</b><span>países con clientes registrados en nuestras plataformas</span></div>
+      <div class="cifra"><b data-n="580" data-mas>580+</b><span>clientes atendidos por las empresas del grupo</span></div>
+      <div class="cifra"><b>24/7</b><span>cobranza y firma operando sin pausa, también en domingo</span></div>
+      <div class="cifra"><b data-n="4">4</b><span>empresas en crédito, tecnología legal, cobranza y hospitalidad</span></div>
+    </div>
   </div>
 
   <section id="portafolio">
@@ -133,6 +145,7 @@
         <div class="info">
           <p class="giro">01 · Crédito personal</p>
           <h3>Solú</h3>
+          <p class="dato">Aprobación en minutos, dinero el mismo día</p>
           <p>Préstamos personales con la disciplina de una institución financiera y la cercanía de quien conoce a su cliente por su nombre.</p>
           <p class="tesis">El crédito bien otorgado cambia trayectorias. Por eso se decide rápido con datos y se cobra con respeto.</p>
           <a class="ir" href="https://solufintech.com" target="_blank" rel="noopener">Visitar Solú <span>→</span></a>
@@ -144,6 +157,7 @@
         <div class="info">
           <p class="giro">02 · Firma electrónica</p>
           <h3>SignSolú</h3>
+          <p class="dato">Clientes en 26 países</p>
           <p>La infraestructura de confianza para que un acuerdo valga lo mismo en pantalla que en papel. Contratos y consentimientos firmados con validez legal en México.</p>
           <p class="tesis">La confianza es un producto. Quien la vuelve simple se queda con el momento más importante de cada negocio, la firma.</p>
           <a class="ir" href="https://signsolu.com" target="_blank" rel="noopener">Visitar SignSolú <span>→</span></a>
@@ -155,6 +169,7 @@
         <div class="info">
           <p class="giro">03 · Cobranza automatizada</p>
           <h3>Makatea</h3>
+          <p class="dato">Opera las 24 horas por WhatsApp</p>
           <p>Cobranza por WhatsApp que trabaja de día y de noche sin perder las formas. Hecha para financieras y negocios que cobran cada semana y no pueden olvidar a nadie.</p>
           <p class="tesis">Cobrar bien es una forma de servicio. El sistema recuerda y acompaña para que el equipo se dedique a lo que sí requiere criterio.</p>
           <a class="ir" href="https://makatea.ai" target="_blank" rel="noopener">Visitar Makatea <span>→</span></a>
@@ -166,6 +181,7 @@
         <div class="info">
           <p class="giro">04 · Hospitalidad</p>
           <h3>La Ola</h3>
+          <p class="dato">4 sucursales en Tepic y Zapopan</p>
           <p>Mariscos del Pacífico servidos con oficio en Tepic y Zapopan. Una casa donde la mesa larga y la cerveza fría son parte de la receta.</p>
           <p class="tesis">Una marca de hospitalidad se construye plato por plato, y la lealtad del cliente se gana en la segunda visita.</p>
           <a class="ir" href="https://laola.mx" target="_blank" rel="noopener">Visitar La Ola <span>→</span></a>
@@ -208,6 +224,15 @@
   addEventListener("scroll", alScroll, { passive: true }); alScroll();
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("visto"); io.unobserve(e.target); } }), { threshold: .1 });
   document.querySelectorAll(".aparece").forEach(el => io.observe(el));
+  // Las cifras cuentan desde cero la primera vez que se ven
+  const cuenta = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return; cuenta.unobserve(e.target);
+    const el = e.target, fin = +el.dataset.n, mas = "mas" in el.dataset, t0 = performance.now();
+    const paso = ahora => { const k = Math.min(1, (ahora - t0) / 1600), v = Math.round(fin * (1 - Math.pow(1 - k, 3)));
+      el.textContent = v + (mas && k === 1 ? "+" : ""); if (k < 1) requestAnimationFrame(paso); };
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) requestAnimationFrame(paso);
+  }), { threshold: .6 });
+  document.querySelectorAll("[data-n]").forEach(el => cuenta.observe(el));
   // Las capturas se pintan a color cuando pasan por el centro de la pantalla
   const centro = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle("color", e.isIntersecting)), { rootMargin: "-30% 0px -30% 0px" });
   document.querySelectorAll(".captura").forEach(el => centro.observe(el));
