@@ -1,4 +1,22 @@
 # Sólo lo interpreta Netlify.
-# Liga corta del laboratorio de redes (13-nov-2026): la función redes-ir de Playground anota el
-# clic y manda a la página con sus UTM. Proxy (200): quien da clic sólo ve aliviane.mx.
+# 14-dic-2026: aliviane.mx cerró. Las muestras y las páginas fijas pasaron a pilsi.art.
+# Liga corta del laboratorio de redes (13-nov-2026), se queda para que no fallen ligas viejas.
 /r/*   https://paijaiknxbtpjipnyhnh.supabase.co/functions/v1/redes-ir/:splat   200!
+
+# Muestras de negocios → su página en Pilsi
+/sitios/*   https://pilsi.art/negocios/:splat   301!
+
+# Páginas fijas → su copia en Pilsi (2 tarjetas no tienen copia: van a /para-contratar)
+/herramientas/tarjeta-de-presentacion-digital/*   https://pilsi.art/para-contratar   301!
+/herramientas/tarjetas-de-presentacion/*          https://pilsi.art/para-contratar   301!
+/herramientas/*   https://pilsi.art/herramientas/:splat   301!
+/guias/*   https://pilsi.art/guias/:splat   301!
+/plantillas/*   https://pilsi.art/plantillas/:splat   301!
+/comparar/*   https://pilsi.art/comparar/:splat   301!
+/paginas-web/*   https://pilsi.art/paginas-web/:splat   301!
+/pagina-web-para-negocio/*   https://pilsi.art/pagina-web-para-negocio/:splat   301!
+/diseno-de-paginas-web/*   https://pilsi.art/diseno-de-paginas-web/:splat   301!
+/landing-page/*   https://pilsi.art/landing-page/:splat   301!
+/sitemap.xml   /   301!
+# Todo lo demás → la portadilla
+/*   /   301
